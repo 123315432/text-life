@@ -1,0 +1,121 @@
+import type { AchievementDef } from '../core/types'
+
+export const ACHIEVEMENTS: AchievementDef[] = [
+  {
+    id: 'bright-face',
+    name: '天生主角',
+    nameEn: 'Natural Lead',
+    desc: '颜值达到 90。',
+    descEn: 'Reach 90 Looks.',
+    test: (state) => state.stats.appearance >= 90,
+  },
+  {
+    id: 'brainstorm',
+    name: '脑内宇宙',
+    nameEn: 'Inner Cosmos',
+    desc: '智力达到 90。',
+    descEn: 'Reach 90 Intellect.',
+    test: (state) => state.stats.intelligence >= 90,
+  },
+  {
+    id: 'iron-body',
+    name: '钢铁之躯',
+    nameEn: 'Iron Body',
+    desc: '体魄达到 90。',
+    descEn: 'Reach 90 Body.',
+    test: (state) => state.stats.physique >= 90,
+  },
+  {
+    id: 'lucky-star',
+    name: '欧皇降临',
+    nameEn: 'Blessed Roll',
+    desc: '运气达到 90。',
+    descEn: 'Reach 90 Luck.',
+    test: (state) => state.stats.luck >= 90,
+  },
+  {
+    id: 'joy-spark',
+    name: '快乐源泉',
+    nameEn: 'Joy Spring',
+    desc: '幸福达到 90。',
+    descEn: 'Reach 90 Joy.',
+    test: (state) => state.stats.happiness >= 90,
+  },
+  {
+    id: 'all-rounder',
+    name: '全能人生',
+    nameEn: 'All-Round Life',
+    desc: '五维全部达到 70。',
+    descEn: 'Reach 70 in all five stats.',
+    test: (state) =>
+      state.stats.appearance >= 70 &&
+      state.stats.intelligence >= 70 &&
+      state.stats.physique >= 70 &&
+      state.stats.luck >= 70 &&
+      state.stats.happiness >= 70,
+  },
+  {
+    id: 'career-choice',
+    name: '职业启航',
+    nameEn: 'Career Launch',
+    desc: '成功选择职业。',
+    descEn: 'Choose a career.',
+    test: (state) => state.careerId !== null,
+  },
+  {
+    id: 'longevity',
+    name: '长寿者',
+    nameEn: 'Long-Lived',
+    desc: '活到 90 岁以上。',
+    descEn: 'Reach age 90.',
+    test: (state) => state.age >= 90,
+  },
+  {
+    id: 'century',
+    name: '百岁人生',
+    nameEn: 'Century Life',
+    desc: '活到 100 岁以上。',
+    descEn: 'Reach age 100.',
+    test: (state) => state.age >= 100,
+  },
+  {
+    id: 'reincarnate',
+    name: '转世者',
+    nameEn: 'Reborn',
+    desc: '完成一次转世。',
+    descEn: 'Complete one rebirth.',
+    test: (state) => state.generation > 1,
+  },
+  {
+    id: 'third-life',
+    name: '三世行者',
+    nameEn: 'Third-Life Walker',
+    desc: '进入第三世人生。',
+    descEn: 'Enter your third lifetime.',
+    test: (state) => state.generation >= 3,
+  },
+  {
+    id: 'warm-hearted',
+    name: '温柔底色',
+    nameEn: 'Warm-Hearted',
+    desc: '留下温暖的人生印记。',
+    descEn: 'Leave a warm mark on your life.',
+    test: (state) => state.flags.includes('warm'),
+  },
+  {
+    id: 'born-leader',
+    name: '带队的人',
+    nameEn: 'Born Leader',
+    desc: '做出一次带领他人的选择。',
+    descEn: 'Make a choice that leads others.',
+    test: (state) => state.flags.includes('leader'),
+  },
+  {
+    id: 'many-paths',
+    name: '多路人生',
+    nameEn: 'Many Paths',
+    desc: '解锁医生、旅行者或创业者职业。',
+    descEn: 'Unlock the Doctor, Traveler, or Founder career.',
+    test: (state) => state.careerId === 'doctor' || state.careerId === 'traveler' || state.careerId === 'founder',
+  },
+]

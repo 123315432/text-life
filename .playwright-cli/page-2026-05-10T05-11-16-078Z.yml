@@ -1,0 +1,180 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - paragraph [ref=e7]: 文字人生 · 第 1 世
+        - button "切换到英文" [ref=e8] [cursor=pointer]: EN
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: 今年
+          - heading "0 岁" [level=1] [ref=e12]
+          - paragraph [ref=e13]: 第一年开始前，你可以接受一个命运挑战，也可以保留自由人生。
+        - generic [ref=e14]:
+          - generic [ref=e15]: 人生阶段
+          - strong [ref=e16]: 童年
+          - paragraph [ref=e17]: "职业: 未选择"
+          - generic [ref=e18]: "体魄型 · 当前最亮的是: 体魄"
+      - generic [ref=e19]:
+        - article [ref=e20]:
+          - generic [ref=e21]: 出生地
+          - strong [ref=e22]: 江南雨镇
+        - article [ref=e23]:
+          - generic [ref=e24]: 家庭
+          - strong [ref=e25]: 热闹大家庭
+        - article [ref=e26]:
+          - generic [ref=e27]: 天赋
+          - strong [ref=e28]: 体魄型
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - paragraph [ref=e33]: 生命体征
+            - heading "此刻的你" [level=2] [ref=e34]
+          - generic [ref=e35]: 体魄 68
+        - generic [ref=e36]:
+          - generic [ref=e40]: 颜值 49
+          - generic [ref=e41]: 智力 62
+          - generic [ref=e42]: 体魄 68
+          - generic [ref=e43]: 运气 40
+          - generic [ref=e44]: 幸福 53
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - generic [ref=e47]: 颜值
+            - generic [ref=e48]: "49"
+          - generic [ref=e51]:
+            - generic [ref=e52]: 智力
+            - generic [ref=e53]: "62"
+          - generic [ref=e56]:
+            - generic [ref=e57]: 体魄
+            - generic [ref=e58]: "68"
+          - generic [ref=e61]:
+            - generic [ref=e62]: 运气
+            - generic [ref=e63]: "40"
+          - generic [ref=e66]:
+            - generic [ref=e67]: 幸福
+            - generic [ref=e68]: "53"
+      - generic [ref=e71]:
+        - article [ref=e72]:
+          - generic [ref=e73]: 出身档案
+          - strong [ref=e74]: 江南雨镇 · 热闹大家庭
+          - paragraph [ref=e75]: 故事刚刚开始，第一页还带着新纸的温度。
+        - article [ref=e76]:
+          - generic [ref=e77]: 前世余温
+          - strong [ref=e78]: 这一次是空白起笔
+          - paragraph [ref=e79]: 没有前世继承，所有变化都由这一世亲手积累。
+        - article [ref=e80]:
+          - generic [ref=e81]: 眼下这一页
+          - strong [ref=e82]: 继续向前
+          - paragraph [ref=e83]: 按下“度过一年”，让时间继续流动，新的片段会自己出现。
+  - generic [ref=e84]:
+    - generic [ref=e85]:
+      - generic [ref=e86]:
+        - paragraph [ref=e87]: 人生片段
+        - heading "时间会把选择写成记录" [level=2] [ref=e88]
+      - generic [ref=e89]: 最近 12 条
+    - generic [ref=e90]:
+      - generic [ref=e91]:
+        - generic [ref=e92]: 平稳年份
+        - generic [ref=e93]: 童年
+      - heading "本轮轮到你了" [level=2] [ref=e94]
+      - paragraph [ref=e95]: 点击“度过一年”推进年龄，系统会自动抽取对应年龄段事件，让生活继续往前走。
+    - article [ref=e97]:
+      - generic [ref=e98]:
+        - generic [ref=e99]: 0岁
+        - generic [ref=e100]: 童年
+      - heading "诞生" [level=3] [ref=e101]
+      - paragraph [ref=e102]: 出生在江南雨镇，来自热闹大家庭。你干干净净地来到这里。 天赋更偏向体魄型。
+      - generic [ref=e103]:
+        - generic [ref=e104]: 出生
+        - generic [ref=e105]: 先天属性已生成
+  - generic [ref=e106]:
+    - generic [ref=e107]:
+      - generic [ref=e108]:
+        - paragraph [ref=e109]: 下一步
+        - heading "继续把日子往前过" [level=2] [ref=e110]
+      - paragraph [ref=e111]: 每一年都会触发新的事件或关键决定。
+    - button "度过一年" [ref=e112] [cursor=pointer]
+    - generic [ref=e113]:
+      - button "存档" [ref=e114] [cursor=pointer]
+      - button "读档" [ref=e115] [cursor=pointer]
+      - button "分享" [ref=e116] [cursor=pointer]
+      - button "新生" [ref=e117] [cursor=pointer]
+      - button "转世" [disabled] [ref=e118]
+  - complementary [ref=e119]:
+    - generic [ref=e120]:
+      - generic [ref=e121]:
+        - generic [ref=e122]:
+          - paragraph [ref=e123]: 命运挑战
+          - heading "开局牌组" [level=2] [ref=e124]
+        - generic [ref=e125]: 开局可选
+      - article [ref=e126]:
+        - generic [ref=e127]: 自由人生
+        - strong [ref=e128]: 自由人生
+        - paragraph [ref=e129]: 不附加挑战目标，按正常人生节奏推进。
+      - generic [ref=e130]:
+        - button "自由人生 自由人生 不附加挑战目标，按正常人生节奏推进。" [ref=e131] [cursor=pointer]:
+          - generic [ref=e132]: 自由人生
+          - strong [ref=e133]: 自由人生
+          - generic [ref=e134]: 不附加挑战目标，按正常人生节奏推进。
+        - 'button "困难 病弱微光 体魄大幅降低，用更谨慎的一生把身体重新养回来。 开局影响: 智力+4 / 体魄-26 / 幸福-6" [ref=e135] [cursor=pointer]':
+          - generic [ref=e136]: 困难
+          - strong [ref=e137]: 病弱微光
+          - generic [ref=e138]: 体魄大幅降低，用更谨慎的一生把身体重新养回来。
+          - emphasis [ref=e139]: "开局影响: 智力+4 / 体魄-26 / 幸福-6"
+        - 'button "挑战 寒门逆袭 运气和幸福偏低开局，靠职业、学习和长期积累翻盘。 开局影响: 智力-4 / 运气-14 / 幸福-10" [ref=e140] [cursor=pointer]':
+          - generic [ref=e141]: 挑战
+          - strong [ref=e142]: 寒门逆袭
+          - generic [ref=e143]: 运气和幸福偏低开局，靠职业、学习和长期积累翻盘。
+          - emphasis [ref=e144]: "开局影响: 智力-4 / 运气-14 / 幸福-10"
+        - 'button "挑战 风暴旅人 体魄和运气受损，但每一次选择都在替你积累穿越风暴的履历。 开局影响: 体魄-10 / 运气-10 / 幸福+4" [ref=e145] [cursor=pointer]':
+          - generic [ref=e146]: 挑战
+          - strong [ref=e147]: 风暴旅人
+          - generic [ref=e148]: 体魄和运气受损，但每一次选择都在替你积累穿越风暴的履历。
+          - emphasis [ref=e149]: "开局影响: 体魄-10 / 运气-10 / 幸福+4"
+    - generic [ref=e150]:
+      - generic [ref=e151]:
+        - paragraph [ref=e152]: 职业池
+        - heading "成年后的路" [level=2] [ref=e153]
+      - generic [ref=e154]: 18 岁解锁
+    - list [ref=e155]:
+      - listitem [ref=e156]:
+        - generic [ref=e157]: 学者
+        - generic [ref=e158]: 靠智力吃饭，越钻越深。
+      - listitem [ref=e159]:
+        - generic [ref=e160]: 运动员
+        - generic [ref=e161]: 身体就是资本，强度换回报。
+      - listitem [ref=e162]:
+        - generic [ref=e163]: 艺术家
+        - generic [ref=e164]: 把感受变成作品，颜值和幸福都涨。
+      - listitem [ref=e165]:
+        - generic [ref=e166]: 工程师
+        - generic [ref=e167]: 逻辑和稳定性是你的工地。
+      - listitem [ref=e168]:
+        - generic [ref=e169]: 管理者
+        - generic [ref=e170]: 在复杂关系里找平衡，把人和目标拧到一起。
+      - listitem [ref=e171]:
+        - generic [ref=e172]: 医生
+        - generic [ref=e173]: 和时间赛跑，也和自己的体力赛跑。
+      - listitem [ref=e174]:
+        - generic [ref=e175]: 旅行者
+        - generic [ref=e176]: 把世界当地图，靠运气和体力闯关。
+      - listitem [ref=e177]:
+        - generic [ref=e178]: 创业者
+        - generic [ref=e179]: 把不确定性当燃料，靠判断和好运续航。
+    - generic [ref=e180]:
+      - generic [ref=e182]:
+        - paragraph [ref=e183]: 成就架
+        - heading "已解锁 0" [level=2] [ref=e184]
+      - generic [ref=e185]:
+        - generic [ref=e186]:
+          - text: 天生主角
+          - generic [ref=e187]: 颜值达到 90。
+        - generic [ref=e188]:
+          - text: 脑内宇宙
+          - generic [ref=e189]: 智力达到 90。
+        - generic [ref=e190]:
+          - text: 钢铁之躯
+          - generic [ref=e191]: 体魄达到 90。
+        - generic [ref=e192]:
+          - text: 欧皇降临
+          - generic [ref=e193]: 运气达到 90。

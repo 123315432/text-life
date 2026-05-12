@@ -1,0 +1,16 @@
+{
+  "version": "1.0.1",
+  "name": "text-life",
+  "path": "D:\\Code\\text-life",
+  "stats": {
+    "files": 13,
+    "symbols": 240,
+    "relationships": 997,
+    "clusters": 7,
+    "flows": 2,
+    "dead_code": 11,
+    "coupled_pairs": 0,
+    "embeddings": 253
+  },
+  "last_indexed_at": "2026-05-10T03:22:45.801253+00:00"
+}

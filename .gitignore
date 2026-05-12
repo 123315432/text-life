@@ -1,0 +1,5 @@
+node_modules/
+.axon/kuzu
+android/.gradle/
+android/app/build/
+dist/

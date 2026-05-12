@@ -1,0 +1,298 @@
+{
+  "project": "text-life",
+  "root": "D:\\Code\\text-life",
+  "updated_at": "2026-05-08T08:57:48+08:00",
+  "updated_by": "team1-asset-doc-final",
+  "primary_live_graph": "axon",
+  "secondary_graph": "codegraphcontext",
+  "snapshot_tool": "graphify",
+  "memory_backend": "graphiti",
+  "last_snapshot_at": "2026-05-08T01:00:00+08:00",
+  "last_memory_sync_at": "",
+  "focus_area": "translation, bugfix, UI, gameplay feedback, asset cleanup, and graph handoff",
+  "index_scope": {
+    "included": [
+      "index.html",
+      "package.json",
+      "tsconfig.json",
+      "src/**",
+      "public/**",
+      "docs/STATUS.md",
+      "CLAUDE.md",
+      "analysis/graph-workbench/**"
+    ],
+    "excluded_by_cgcignore": [
+      ".git/",
+      "node_modules/",
+      "dist/",
+      "build/",
+      ".next/",
+      ".turbo/",
+      ".cache/",
+      ".venv/",
+      "venv/",
+      "__pycache__/",
+      ".pytest_cache/",
+      "coverage/"
+    ]
+  },
+  "package": {
+    "name": "text-life",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+      "dev": "vite",
+      "build": "tsc && vite build",
+      "preview": "vite preview"
+    },
+    "devDependencies": [
+      "typescript",
+      "vite"
+    ]
+  },
+  "counts": {
+    "career_defs": 8,
+    "achievement_defs": 14,
+    "event_defs": 43
+  },
+  "verification": {
+    "build": "npm run build passed",
+    "translation_coverage": "43 event translations matched EVENT_POOL, choice counts matched, 8 careers and 14 achievements include English display fields",
+    "runtime_smoke": "Playwright desktop 1366x900 and mobile 390x844 passed zh/en toggle, advance-year flow, and non-empty screenshot checks",
+    "preview_url": "http://127.0.0.1:4196/"
+  },
+  "entry_chain": [
+    "index.html",
+    "src/main.ts",
+    "src/ui/app.ts"
+  ],
+  "storage": {
+    "type": "localStorage",
+    "key": "text-life.save.v1",
+    "reader": "src/core/game.ts:loadGame",
+    "writer": "src/core/game.ts:saveGame"
+  },
+  "nodes": [
+    {
+      "id": "index.html",
+      "kind": "html-entry",
+      "facts": [
+        "defines #app",
+        "loads /src/main.ts",
+        "sets theme-color #f1ddcc"
+      ]
+    },
+    {
+      "id": "src/main.ts",
+      "kind": "bootstrap",
+      "facts": [
+        "imports src/style.css",
+        "calls mountGame(root)"
+      ]
+    },
+    {
+      "id": "src/ui/app.ts",
+      "kind": "ui-controller",
+      "facts": [
+        "holds current GameState",
+        "dispatches data-action clicks",
+        "renders after state sync"
+      ]
+    },
+    {
+      "id": "src/ui/render.ts",
+      "kind": "renderer",
+      "facts": [
+        "exports renderApp(state)",
+        "returns HTML string",
+        "renders action buttons with data-action",
+        "renders locale-specific UI",
+        "renders achievement shelf"
+      ]
+    },
+    {
+      "id": "src/core/game.ts",
+      "kind": "state-machine",
+      "facts": [
+        "exports lifecycle actions",
+        "reads data pools",
+        "persists GameState",
+        "generates localized prompt/history fields"
+      ]
+    },
+    {
+      "id": "src/core/types.ts",
+      "kind": "types",
+      "facts": [
+        "defines GameState",
+        "defines Prompt/Event/Career/Achievement types"
+      ]
+    },
+    {
+      "id": "src/core/utils.ts",
+      "kind": "utils",
+      "facts": [
+        "defines SAVE_KEY",
+        "normalizes stats",
+        "applies stat deltas"
+      ]
+    },
+    {
+      "id": "src/data/careers.ts",
+      "kind": "data",
+      "facts": [
+        "exports CAREERS"
+      ]
+    },
+    {
+      "id": "src/data/achievements.ts",
+      "kind": "data",
+      "facts": [
+        "exports ACHIEVEMENTS"
+      ]
+    },
+    {
+      "id": "src/data/events.ts",
+      "kind": "data",
+      "facts": [
+        "exports EVENT_POOL"
+      ]
+    },
+    {
+      "id": "src/data/translations.ts",
+      "kind": "data",
+      "facts": [
+        "exports localization helpers",
+        "covers event title/text/choice translations",
+        "provides old-save fallback labels"
+      ]
+    },
+    {
+      "id": "src/style.css",
+      "kind": "style",
+      "facts": [
+        "defines warm visual theme"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "index.html",
+      "to": "src/main.ts",
+      "relation": "loads module"
+    },
+    {
+      "from": "src/main.ts",
+      "to": "src/style.css",
+      "relation": "imports"
+    },
+    {
+      "from": "src/main.ts",
+      "to": "src/ui/app.ts",
+      "relation": "imports mountGame"
+    },
+    {
+      "from": "src/ui/app.ts",
+      "to": "src/ui/render.ts",
+      "relation": "calls renderApp"
+    },
+    {
+      "from": "src/ui/app.ts",
+      "to": "src/core/game.ts",
+      "relation": "calls lifecycle actions"
+    },
+    {
+      "from": "src/ui/render.ts",
+      "to": "src/core/game.ts",
+      "relation": "reads display helpers"
+    },
+    {
+      "from": "src/ui/render.ts",
+      "to": "src/core/utils.ts",
+      "relation": "uses display/stat helpers"
+    },
+    {
+      "from": "src/ui/render.ts",
+      "to": "src/data/careers.ts",
+      "relation": "renders career list"
+    },
+    {
+      "from": "src/ui/render.ts",
+      "to": "src/data/achievements.ts",
+      "relation": "renders achievements"
+    },
+    {
+      "from": "src/ui/render.ts",
+      "to": "src/data/translations.ts",
+      "relation": "uses localization helpers"
+    },
+    {
+      "from": "src/core/game.ts",
+      "to": "src/data/careers.ts",
+      "relation": "reads career definitions"
+    },
+    {
+      "from": "src/core/game.ts",
+      "to": "src/data/events.ts",
+      "relation": "reads event pool"
+    },
+    {
+      "from": "src/core/game.ts",
+      "to": "src/data/achievements.ts",
+      "relation": "runs achievement tests"
+    },
+    {
+      "from": "src/core/game.ts",
+      "to": "src/data/translations.ts",
+      "relation": "generates localized text"
+    },
+    {
+      "from": "src/data/careers.ts",
+      "to": "src/core/types.ts",
+      "relation": "imports type"
+    },
+    {
+      "from": "src/data/achievements.ts",
+      "to": "src/core/types.ts",
+      "relation": "imports type"
+    },
+    {
+      "from": "src/data/events.ts",
+      "to": "src/core/types.ts",
+      "relation": "imports type"
+    },
+    {
+      "from": "src/data/translations.ts",
+      "to": "src/data/events.ts",
+      "relation": "maps event ids to translations"
+    },
+    {
+      "from": "src/data/translations.ts",
+      "to": "src/data/careers.ts",
+      "relation": "maps career fallback labels"
+    }
+  ],
+  "runtime_actions": [
+    "advance",
+    "choice",
+    "rebirth",
+    "save",
+    "load",
+    "reset",
+    "locale"
+  ],
+  "open_questions": [
+    "Refresh analysis/graph-workbench/snapshots/ only after a future architecture-level change.",
+    "src/assets/hero.png remains unused and retained as a possible custom visual candidate.",
+    "Git history, owner, and blame facts are unavailable because D:\\Code\\text-life is not a git repository in this shell."
+  ],
+  "notes": [
+    "Only locally confirmed facts were recorded.",
+    "Runtime code now supports zh/en rendering from the shared locale field.",
+    "Achievement shelf adds persistent short-term progression feedback.",
+    "Removed unused starter leftovers: src/counter.ts, src/assets/vite.svg, src/assets/typescript.svg, and public/icons.svg.",
+    "npm run build passed after the final pass.",
+    "External references used for this pass: Microsoft localization overview, Google Android touch target guidance, and Unity Learn game design core loop/feedback guidance."
+  ]
+}
